@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Estético</title>
+    <meta name="description" content="Um aplicativo de temporizador Pomodoro calmante e minimalista.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Pomodoro</h1>
+        </header>
+        <main class="timer-card glass-panel">
+            <div class="mode-selector">
+                <button id="mode-pomodoro" class="active">Foco</button>
+                <button id="mode-short-break">Pausa Curta</button>
+                <button id="mode-long-break">Pausa Longa</button>
+            </div>
+            
+            <div class="timer-display" aria-label="Tempo restante">
+                <span id="minutes">25</span>:<span id="seconds">00</span>
+            </div>
+            
+            <div class="controls">
+                <button id="btn-start" class="btn-primary"><i class="fas fa-play"></i> Iniciar</button>
+                <button id="btn-pause" class="btn-secondary hidden"><i class="fas fa-pause"></i> Pausar</button>
+                <button id="btn-reset" class="btn-icon" title="Reiniciar temporizador" aria-label="Reiniciar temporizador"><i class="fas fa-redo"></i></button>
+            </div>
+        </main>
+        <footer>
+            <p>Mantenha a calma e o foco. | <a href="sobre.html">Sobre</a> | <a href="faq.html">FAQ</a></p>
+        </footer>
+    </div>
+    <!-- Alarme suave da interface de usuário -->
+    <audio id="alarm-sound" src="https://assets.mixkit.co/sfx/preview/mixkit-software-interface-back-2575.mp3" preload="auto"></audio>
+    <script src="script.js"></script>
+</body>
+</html>

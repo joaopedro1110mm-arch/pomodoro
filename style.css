@@ -1,0 +1,304 @@
+:root {
+    --text-color: #4a5568;
+    --panel-bg: rgba(255, 255, 255, 0.45);
+    --panel-border: rgba(255, 255, 255, 0.5);
+    --btn-primary-bg: #a8d5ba;
+    --btn-primary-shadow: rgba(168, 213, 186, 0.5);
+    --btn-secondary-bg: #ffd166;
+    --btn-secondary-shadow: rgba(255, 209, 102, 0.5);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    /* Gradiente calmo inicial (Foco) */
+    background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+    background-size: 200% 200%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--text-color);
+    transition: background 1s ease;
+}
+
+.app-container {
+    width: 100%;
+    max-width: 450px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header h1 {
+    font-weight: 300;
+    font-size: 2.8rem;
+    margin-bottom: 30px;
+    color: white;
+    text-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    letter-spacing: 2px;
+}
+
+.glass-panel {
+    background: var(--panel-bg);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--panel-border);
+    border-radius: 40px;
+    padding: 50px 40px;
+    width: 100%;
+    box-shadow: 0 15px 35px 0 rgba(31, 38, 135, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.mode-selector {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 45px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 25px;
+    padding: 6px;
+}
+
+.mode-selector button {
+    background: transparent;
+    border: none;
+    padding: 10px 15px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-color);
+    cursor: pointer;
+    border-radius: 20px;
+    transition: all 0.4s ease;
+    opacity: 0.6;
+    flex: 1;
+}
+
+.mode-selector button.active {
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    opacity: 1;
+    transform: scale(1.02);
+}
+
+.timer-display {
+    font-size: 7rem;
+    font-weight: 300;
+    line-height: 1;
+    margin-bottom: 45px;
+    color: #2d3748;
+    font-variant-numeric: tabular-nums;
+    text-shadow: 0 4px 20px rgba(255,255,255,0.4);
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+    outline: none;
+}
+
+.btn-primary, .btn-secondary {
+    padding: 18px 35px;
+    font-size: 1.15rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 170px;
+    justify-content: center;
+}
+
+.btn-primary {
+    background: var(--btn-primary-bg);
+    color: #1a202c;
+    box-shadow: 0 8px 25px var(--btn-primary-shadow);
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px var(--btn-primary-shadow);
+}
+
+.btn-secondary {
+    background: var(--btn-secondary-bg);
+    color: #1a202c;
+    box-shadow: 0 8px 25px var(--btn-secondary-shadow);
+}
+
+.btn-secondary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px var(--btn-secondary-shadow);
+}
+
+.btn-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(255, 255, 255, 0.7);
+    color: var(--text-color);
+    font-size: 1.3rem;
+    transition: all 0.3s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-icon:hover {
+    background: white;
+    transform: rotate(180deg);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.hidden {
+    display: none !important;
+}
+
+footer {
+    margin-top: 35px;
+    color: white;
+    font-size: 0.95rem;
+    opacity: 0.9;
+    font-weight: 300;
+}
+
+/* Estilos da Página Sobre */
+.about-page {
+    text-align: left;
+    padding: 40px;
+}
+
+.about-page h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #2d3748;
+}
+
+.about-page p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.about-page p:last-of-type {
+    margin-bottom: 30px;
+}
+
+.btn-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    padding: 12px 25px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.7);
+    color: var(--text-color);
+    transition: all 0.3s ease;
+}
+
+.btn-back:hover {
+    background: white;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transform: translateY(-2px);
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Estilos da FAQ */
+.faq-item {
+    margin-bottom: 15px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.25);
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.faq-item:hover {
+    background: rgba(255, 255, 255, 0.35);
+}
+
+.faq-item summary {
+    padding: 16px 20px;
+    font-weight: 600;
+    font-size: 1rem;
+    color: #2d3748;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: color 0.3s ease;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::before {
+    content: "\f078";
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    font-size: 0.75rem;
+    color: var(--text-color);
+    transition: transform 0.3s ease;
+    margin-right: 4px;
+}
+
+.faq-item[open] summary::before {
+    transform: rotate(180deg);
+}
+
+.faq-item summary:hover {
+    color: #1a202c;
+}
+
+.faq-item p {
+    padding: 0 20px 16px 20px;
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #4a5568;
+}
+
+.faq-item p a {
+    color: var(--text-color);
+    font-weight: 600;
+}
+
+.faq-item p a:hover {
+    color: #1a202c;
+}
+
+.about-page h2 i {
+    margin-right: 10px;
+    color: var(--text-color);
+}
